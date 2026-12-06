@@ -3,7 +3,7 @@
 	<author>X Connections</author>
 	<pluginVersion>1.0.7</pluginVersion>
 	<mirthVersion>4.6.0,4.7.0</mirthVersion>
-	<url>https://x-connections.info</url>
+	<url>https://x-connections.com</url>
 	<description>This plugin provides support for the EDIFACT data type (UN/EDIFACT interchanges, including UNA, release characters and repetition separators).</description>
 	<serverClasses>
 		<string>com.mirth.connect.plugins.datatypes.edifact.server.EDIFACTDataTypeServerPlugin</string>
